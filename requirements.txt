@@ -1,6 +1,0 @@
-requerimiento
- 
-streamlit
-numpy
-pandas
-matplotlib
